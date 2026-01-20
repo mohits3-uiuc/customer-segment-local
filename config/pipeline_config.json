@@ -1,0 +1,33 @@
+{
+  "data_path": "data/customer_spending_train.csv",
+  "test_size": 0.2,
+  "random_state": 42,
+  "clustering": {
+    "n_clusters": 5,
+    "init": "k-means++",
+    "max_iter": 300,
+    "n_init": 10,
+    "random_state": 42
+  },
+  "model_path": "models/segmentation_model.pkl",
+  "scaler_path": "models/scaler.pkl",
+  "metadata_path": "models/metadata.json",
+  "feature_columns": [
+    "grocery_spending",
+    "entertainment_spending",
+    "travel_spending",
+    "education_spending",
+    "health_spending",
+    "pet_spending",
+    "total_spending",
+    "avg_transaction_amount",
+    "transaction_frequency"
+  ],
+  "insurance_recommendations": {
+    "0": "Humana Health Insurance (High health spending)",
+    "1": "Trupanion Pet Insurance (High pet spending)",
+    "2": "JNL/Pac Life Annuity (High savings potential)",
+    "3": "Travel Insurance (Frequent travelers)",
+    "4": "Balanced Portfolio (Diversified spending)"
+  }
+}
